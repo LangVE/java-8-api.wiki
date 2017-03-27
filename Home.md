@@ -45,3 +45,8 @@ numbers.forEach(n -> ...)
 * 지연 연산을 통한 반복 작업 최소화
 * 순차 연산과 병렬 연산 선택 가능
 * Thread-Safe 하지 않은 Collection에 대해서도 병렬처리 수행
+
+### Default Method
+* interface에 기본(Default Method) 구현체를 포함해서 interface의 하위 호환성 보장
+* 공개된 API는 불가능(interface 작성불가)
+* Default Method는 함수형 인터페이스 조건에서 제외
