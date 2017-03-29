@@ -1,4 +1,4 @@
-## Java package Naming conventions
+## Java Package Naming Conventions
 * 소문자를 사용합니다.
 * 도메인을 소유한 회사의 경우 반전된 도메인 명을 사용합니다.
 * 자바 예약어는 사용 할 수 없습니다.
