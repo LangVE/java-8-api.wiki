@@ -1,4 +1,3 @@
-# Java 언어의 표준 기능 명세는 어떻게 만들어 질까요?
 
 Java 언어의 표준 기능 명세는  
 **Java Community Process (JCP)** 라 불리우는 공식화된 기구(mechanism)에 의해 결정됩니다.  
