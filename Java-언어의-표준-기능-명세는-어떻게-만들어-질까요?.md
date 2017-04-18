@@ -9,10 +9,10 @@ Java Development Kit 및 OpenJDK에 대한 개선 제안을 수집하기 위해
 [Java9 특징 훑어보기](https://www.slideshare.net/duriepark/java9-65665865) page. 10
 
 ## 외부링크
-* [OpenJDK Official Page](http://openjdk.java.net) 
-* [JCP Official Page](https://www.jcp.org)
 * [Java Community Process](https://en.wikipedia.org/wiki/Java_Community_Process)  
 * [JDK Enhancement Proposal](https://en.wikipedia.org/wiki/JDK_Enhancement_Proposal)
+* [JCP Official Page](https://www.jcp.org)
+* [OpenJDK Official Page](http://openjdk.java.net) 
 
 ## 함께보기
 * [Request for Comments](https://en.wikipedia.org/wiki/Request_for_Comments)
